@@ -4,3 +4,4 @@ Welcome to the ElasticSearchDoc wiki!
 ### Series bài viết mongo db
 ### https://stackjava.com/huong-dan-mongodb-code-vi-du-java-mongodb
 ### https://medium.com/@ashish_fagna/getting-started-with-elasticsearch-creating-indices-inserting-values-and-retrieving-data-e3122e9b12c6
+### https://medium.com/@babenko.i.a/how-to-make-laravel-and-elasticsearch-become-friends-55ed7690331c
