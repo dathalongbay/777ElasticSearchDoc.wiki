@@ -8,3 +8,6 @@
 ### Loại dữ liệu trong mỗi cột giữa các bản ghi cũng có thể khác nhau
 ### Một cột có thể có nhiều hơn một giá trị (mảng – array)
 ### Các bản ghi có thể có cấu trúc lồng nhau (trong một bản ghi chứa một hoặc nhiều bản ghi khác – nested structure)
+### Trong document oriented database, ta có khái niệm document, mỗi document là một bản ghi (tương ứng với 1 row trong hệ quản trị cơ sở dữ liệu quan hệ)
+
+### Dữ liệu được đóng gói thành từng document, document có thể lưu dưới dạng JSON, XML…
