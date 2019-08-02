@@ -11,3 +11,4 @@ Welcome to the ElasticSearchDoc wiki!
 ### https://medium.com/@ashish_fagna/getting-started-with-elasticsearch-creating-indices-inserting-values-and-retrieving-data-e3122e9b12c6
 ### https://thoughts.t37.net/an-elasticsearch-cheat-sheet-9b92c9211d7b
 ### https://codeburst.io/elasticsearch-by-example-part-3-2ec44d99892d
+### https://codeburst.io/elasticsearch-by-example-part-4-cd11928a579e
