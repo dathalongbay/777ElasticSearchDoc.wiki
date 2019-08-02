@@ -13,3 +13,5 @@ Welcome to the ElasticSearchDoc wiki!
 ### https://codeburst.io/elasticsearch-by-example-part-3-2ec44d99892d
 ### https://codeburst.io/elasticsearch-by-example-part-4-cd11928a579e
 ### https://codeburst.io/elasticsearch-by-example-part-5-6495f69f3797
+### Giới thiệu về fulltext search
+### https://viblo.asia/p/gioi-thieu-ve-full-text-search-BAQ3vV61vbOr
