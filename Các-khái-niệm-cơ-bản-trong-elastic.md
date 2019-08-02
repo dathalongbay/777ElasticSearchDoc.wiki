@@ -18,3 +18,6 @@
 ### Tổng hợp dữ liệu
 ### Tìm kiếm theo tọa độ
 ### Tìm kiếm với big data.
+### Các dữ liệu tổng hợp, dữ liệu được người dùng tải lên sẽ lưu vào database sau đấy đồng bộ hóa sang Elasticsearch.
+
+### Khi người dùng tìm kiếm thì sẽ tìm kiếm trên Elasticsearch, tốc độ vừa nhanh, vừa giảm tải cho database.
