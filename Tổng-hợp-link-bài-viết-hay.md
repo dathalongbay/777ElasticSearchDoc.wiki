@@ -17,3 +17,5 @@ Welcome to the ElasticSearchDoc wiki!
 ### https://viblo.asia/p/gioi-thieu-ve-full-text-search-BAQ3vV61vbOr
 ### Google firebase
 ### https://kipalog.com/posts/Google-Firebase-la-gi--Tao-ung-dung-chat-Firebase
+### Các khái niệm mongodb
+### https://stackjava.com/mongodb/mongodb-la-gi-cac-khai-niem-trong-mongodb.html
