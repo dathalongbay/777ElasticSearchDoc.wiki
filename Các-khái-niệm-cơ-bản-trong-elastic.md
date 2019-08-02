@@ -11,3 +11,10 @@
 ### Tất cả dữ liệu được lưu vào Elasticsearch đều được đánh index (đánh chỉ mục), đây là lý do tại sao hiệu năng tìm kiếm của Elasticsearch rất cao.
 
 ### Việc đánh index của Elasticsearch khá giống với MongoDB tuy nhiên đó đánh index một cách chi tiết hơn, ví dụ bạn có 1 đoạn text ‘tran van b’ khi đánh index trong MongoDB nó sẽ tách ra làm 3 từ là [‘tran’, ‘van’, ‘b’] nếu bạn search từ ‘a’ thì nó sẽ không tìm thấy. Ngược lại Elasticsearch vẫn tìm thấy trong trường hợp này.
+### Chính nhờ cơ chế đánh index và lưu dữ liệu dạng document oriented nên Elasticsearch rất thích hợp trong các trường hợp:
+
+### Tìm kiếm text thông thường, query like, sử dụng cho trương hợp autocomplete
+### Tìm kiếm text và dữ liệu có cấu trúc
+### Tổng hợp dữ liệu
+### Tìm kiếm theo tọa độ
+### Tìm kiếm với big data.
