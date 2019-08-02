@@ -9,3 +9,4 @@ Welcome to the ElasticSearchDoc wiki!
 ### https://medium.com/@MentorMate/elasticsearch-how-to-add-full-text-search-to-your-database-ee2f3ea4d3f3
 ### https://medium.com/data-hackers/comparando-elasticsearch-vs-mongodb-4b5932c613d9?source=search_post
 ### https://medium.com/@ashish_fagna/getting-started-with-elasticsearch-creating-indices-inserting-values-and-retrieving-data-e3122e9b12c6
+### https://thoughts.t37.net/an-elasticsearch-cheat-sheet-9b92c9211d7b
