@@ -15,3 +15,5 @@ Welcome to the ElasticSearchDoc wiki!
 ### https://codeburst.io/elasticsearch-by-example-part-5-6495f69f3797
 ### Giới thiệu về fulltext search
 ### https://viblo.asia/p/gioi-thieu-ve-full-text-search-BAQ3vV61vbOr
+### Google firebase
+### https://kipalog.com/posts/Google-Firebase-la-gi--Tao-ung-dung-chat-Firebase
