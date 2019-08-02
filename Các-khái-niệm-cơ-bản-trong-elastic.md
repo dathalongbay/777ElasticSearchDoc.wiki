@@ -7,3 +7,4 @@
 
 ### Đại khái là thay vì bạn tìm kiếm trên file, trên các database như MySQL, Oracle, MongoDB… thì bạn chuyển dữ liệu đó sang Elasticsearch và thực hiện tìm kiếm trên Elasticsearch sẽ mang lại hiệu quả rất lớn, đặc biệt là trong những trường hợp dữ liệu lớn.
 ### Elasticsearch được viết bằng ngôn ngữ lập trình Java.
+### Elasticsearch hoạt động như một cloud server theo cơ chế RestFUL, tức là bạn có thể thêm/sửa/xóa/tìm kiếm dữ liệu trên ### Elasticsearch với các api http (POST,PUT,DELETE,GET) như gửi request tới một service vậy.
