@@ -12,3 +12,4 @@ Welcome to the ElasticSearchDoc wiki!
 ### https://thoughts.t37.net/an-elasticsearch-cheat-sheet-9b92c9211d7b
 ### https://codeburst.io/elasticsearch-by-example-part-3-2ec44d99892d
 ### https://codeburst.io/elasticsearch-by-example-part-4-cd11928a579e
+### https://codeburst.io/elasticsearch-by-example-part-5-6495f69f3797
