@@ -11,3 +11,8 @@
 ### Trong document oriented database, ta có khái niệm document, mỗi document là một bản ghi (tương ứng với 1 row trong hệ quản trị cơ sở dữ liệu quan hệ)
 
 ### Dữ liệu được đóng gói thành từng document, document có thể lưu dưới dạng JSON, XML…
+### {
+###     "_id" : ObjectId("5b7fcbb31abfa0a237c91f8b"),
+###     "name" : "ronaldo",
+###     "position" : "striker"
+### }
