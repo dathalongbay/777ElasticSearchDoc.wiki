@@ -7,3 +7,4 @@ Welcome to the ElasticSearchDoc wiki!
 ### https://medium.com/@babenko.i.a/how-to-make-laravel-and-elasticsearch-become-friends-55ed7690331c
 ### https://medium.appbase.io/how-to-build-a-movie-search-app-with-react-and-elasticsearch-2470f202291c?source=search_post&gi=f3ee691b71a1
 ### https://medium.com/@MentorMate/elasticsearch-how-to-add-full-text-search-to-your-database-ee2f3ea4d3f3
+### https://medium.com/data-hackers/comparando-elasticsearch-vs-mongodb-4b5932c613d9?source=search_post
