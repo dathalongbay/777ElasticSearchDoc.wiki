@@ -21,3 +21,6 @@ Welcome to the ElasticSearchDoc wiki!
 ### https://stackjava.com/mongodb/mongodb-la-gi-cac-khai-niem-trong-mongodb.html
 ### Elasticsearch gui
 ### https://www.slant.co/topics/11537/~elasticsearch-gui-clients
+### Elastic search PHP
+### https://github.com/elastic/elasticsearch-php
+### https://www.elastic.co/guide/en/elasticsearch/client/php-api/current/index.html
