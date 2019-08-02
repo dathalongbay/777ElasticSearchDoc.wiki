@@ -30,3 +30,7 @@
 ###     `<country>US</country>`
 ###   `</address>`
 ### `</contact>`
+### Khi dữ liệu phát sinh, có thêm 1 trường mới thì ta chỉ cần thêm 1 trường vào đối tượng JSON/XML là được chứ nó không cố định như số cột trong 1 bảng của database sql.
+
+### Một số Document Oriented Database
+### Một database lưu dữ liệu dạng document oriented như MongoDB, Elasticsearch …
