@@ -27,3 +27,5 @@ Welcome to the ElasticSearchDoc wiki!
 ### https://docs.bonsai.io/article/101-php
 ### https://www.elastic.co/guide/en/elasticsearch/guide/current/index-doc.html
 ### https://www.elastic.co/guide/index.html
+### https://www.elastic.co/guide/en/elasticsearch/guide/current/get-doc.html
+### https://www.elastic.co/guide/en/elasticsearch/guide/current/pagination.html
