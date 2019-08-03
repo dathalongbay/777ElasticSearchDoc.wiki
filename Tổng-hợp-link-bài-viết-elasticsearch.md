@@ -29,3 +29,4 @@ Welcome to the ElasticSearchDoc wiki!
 ### https://www.elastic.co/guide/index.html
 ### https://www.elastic.co/guide/en/elasticsearch/guide/current/get-doc.html
 ### https://www.elastic.co/guide/en/elasticsearch/guide/current/pagination.html
+### https://www.elastic.co/guide/en/elasticsearch/client/php-api/current/index.html
