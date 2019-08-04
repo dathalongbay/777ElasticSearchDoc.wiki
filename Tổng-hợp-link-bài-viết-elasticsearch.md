@@ -32,3 +32,7 @@ Welcome to the ElasticSearchDoc wiki!
 ### https://www.elastic.co/guide/en/elasticsearch/client/php-api/current/index.html
 ### https://www.elastic.co/guide/en/elasticsearch/guide/current/get-doc.html
 ### https://www.elastic.co/guide/en/elasticsearch/guide/current/pagination.html
+### https://viblo.asia/p/tim-hieu-ve-transaction-trong-mysql-RnB5pnxGZPG
+### https://vietjack.com/java/khoa-hoc-java-offline.jsp
+### https://vietjack.com/bai-tap-php/sap-xep-chon-trong-php.jsp
+### https://tedu.com.vn/khoa-hoc/phan-tich-thiet-ke-csdl-voi-10-loai-du-an-21.html
