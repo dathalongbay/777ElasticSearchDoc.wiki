@@ -1,0 +1,1 @@
+### Laravel Envoy cung cấp một cú pháp sạch, tối ưu cho việc khai báo các task phổ biến mà bạn chạy trên 1 remote server . Sử dụng cú pháp theo phong cách blade , bạn có thể dễ dàng thiết lập các task cho việc deploy, chạy câu lệnh artisan và hơn thế nữa . Hiện tại , Envoy chỉ hỗ trợ Mã và hệ điều hành Linux . 
