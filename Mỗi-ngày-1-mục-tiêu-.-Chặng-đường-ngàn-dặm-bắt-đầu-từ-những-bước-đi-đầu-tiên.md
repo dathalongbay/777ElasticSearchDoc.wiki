@@ -6,3 +6,4 @@
 ### - Laravel Passport
 ### - Laravel debug bar
 ### - Laravel Query Builder 
+### - keyword "jwt laravel api"
