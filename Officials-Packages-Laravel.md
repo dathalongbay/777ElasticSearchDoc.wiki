@@ -12,4 +12,5 @@
 ### - Laravel Socialite In addition to typical, form based authentication, Laravel also provides a simple, convenient way to authenticate with OAuth providers using Laravel Socialite. Socialite currently supports authentication with Facebook, Twitter, LinkedIn, Google, GitHub, GitLab and Bitbucket.
 ### - Laravel Telescope is an elegant debug assistant for the Laravel framework. Telescope provides insight into the requests coming into your application, exceptions, log entries, database queries, queued jobs, mail, notifications, cache operations, scheduled tasks, variable dumps and more. Telescope makes a wonderful companion to your local Laravel development environment.
 Laravel Telescope là 1 công cụ debug cho laravel fw. Telescope cung cấp tập trung vào trong request đến ứng dụng của bạn , ngoại lệ , log đầu vào, database query , job , mail ...
-# Laravel debug bar 
+# Laravel debug bar : Tool debug bar cho laravel ...
+
