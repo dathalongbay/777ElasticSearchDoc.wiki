@@ -1,0 +1,3 @@
+Phần mềm HRM phần mềm quản lý nhân sự 
+CRM là viết tắt của từ Customer Relationship Management – Quản trị quan hệ khách hàng. Đó là chiến lược của các công ty trong việc phát triển quan hệ gắn bó với khách hàng qua nghiên cứu, tìm hiểu kỹ lưỡng nhu cầu và thói quen của khách hàng, tiếp cận và giao tiếp với khách hàng một cách có hệ thống và hiệu quả, quản lý các thông tin của khách hàng như thông tin về tài khoản, nhu cầu, liên lạc… nhằm phục vụ khách hàng tốt hơn.
+CRM là phần mềm quản trị quan hệ khách hàng hay quản lý khách hàng 
